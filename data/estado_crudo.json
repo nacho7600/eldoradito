@@ -1,9 +1,9 @@
 {
-  "ultimo_ms": 1796784019862,
+  "ultimo_ms": 1796786421656,
   "cubierto_desde_ms": 0,
-  "intento_ms": 1796784019862,
+  "intento_ms": 1796786421656,
   "estado": {
-    "temp_current": 239,
+    "temp_current": 235,
     "windspeed_gust": 106,
     "feellike_temp": 189,
     "temp_current_external": 179,
@@ -37,7 +37,7 @@
     "data": "AAEBAQEBAQEBAQEBAQEBAQEBAQEBAAAAAAAAAAAA/////////////w==",
     "setting": "AAEBAQEBAQEBAQED//////////////////////////8=",
     "direc_format": "name",
-    "sensor_line": "AMh/f3////////////////////////////////////8=",
+    "sensor_line": "AH9/f3////////////////////////////////////8=",
     "bklight_setting": "AAEAAgEVAAYAAAA=",
     "data_overflow": "AAAAAAMDAwMDAwMDAwMDAwMDAwMD/////////////////////////w==",
     "Rain_event": 0,
