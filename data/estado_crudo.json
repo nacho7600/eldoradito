@@ -1,17 +1,17 @@
 {
-  "ultimo_ms": 1796997016458,
+  "ultimo_ms": 1796998821161,
   "cubierto_desde_ms": 0,
-  "intento_ms": 1796997016458,
+  "intento_ms": 1796998821161,
   "estado": {
-    "temp_current": 236,
-    "windspeed_gust": 53,
-    "feellike_temp": 225,
+    "temp_current": 243,
+    "windspeed_gust": 79,
+    "feellike_temp": 226,
     "temp_current_external": 203,
-    "dew_point_temp": 154,
+    "dew_point_temp": 161,
     "heat_index": 203,
-    "humidity_outdoor": 74,
-    "windspeed_avg": 49,
-    "humidity_value": 56,
+    "humidity_outdoor": 77,
+    "windspeed_avg": 69,
+    "humidity_value": 54,
     "atmospheric_pressture": 1002,
     "pressure_drop": 1002,
     "rain_24h": 0,
@@ -43,8 +43,8 @@
     "Rain_event": 0,
     "Wind_speed": 0,
     "Wing_direction": "AABDAAD//wAA",
-    "Light_intensity": 9086,
-    "sunlight_time": 147,
+    "Light_intensity": 11396,
+    "sunlight_time": 178,
     "rain_month": 0
   }
 }
