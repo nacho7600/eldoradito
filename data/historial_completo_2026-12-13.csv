@@ -1,0 +1,3 @@
+fecha_utc,cambio,bateria,humedad,humedad_interior,lluvia_mm,lluvia_tasa_mmh,presion,punto_rocio,rafaga_kmh,temperatura,temperatura_interior,uv,viento_kmh
+2026-12-13 00:00:25,windspeed_gust,100.0,87.0,59.0,0.0,0.0,999.0,15.6,9.3,17.9,23.6,0.0,7.2
+2026-12-13 00:00:28,consulta,100.0,87.0,59.0,0.0,0.0,999.0,15.6,9.3,17.9,23.6,0.0,7.2
