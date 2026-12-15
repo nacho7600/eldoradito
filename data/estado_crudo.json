@@ -1,9 +1,9 @@
 {
-  "ultimo_ms": 1797320418969,
+  "ultimo_ms": 1797322816477,
   "cubierto_desde_ms": 0,
-  "intento_ms": 1797320418969,
+  "intento_ms": 1797322816477,
   "estado": {
-    "temp_current": 209,
+    "temp_current": 208,
     "windspeed_gust": 319,
     "feellike_temp": 142,
     "temp_current_external": 164,
@@ -12,8 +12,8 @@
     "humidity_outdoor": 91,
     "windspeed_avg": 200,
     "humidity_value": 63,
-    "atmospheric_pressture": 995,
-    "pressure_drop": 995,
+    "atmospheric_pressture": 996,
+    "pressure_drop": 996,
     "rain_24h": 0,
     "battery_percentage": 100,
     "temp_unit_convert": "c",
